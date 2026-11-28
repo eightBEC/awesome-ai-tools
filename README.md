@@ -44,6 +44,7 @@ Stay up-to-date with the latest AI news, research, and insights through curated 
 - **Papers with Code** — Latest ML research with code: <https://paperswithcode.com>
 - **Towards Data Science** — Medium publication on data science and AI: <https://towardsdatascience.com>
 - **Niklas Hediloff's Blog** - Hands-on AI blog: <https://heidloff.net/>
+- **AiToolsReviews** — Independent, hands-on reviews and comparisons of AI tools: <https://aitoolsreviews.us>
 
 ---
 
