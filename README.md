@@ -139,6 +139,7 @@ AI-powered coding assistants and agents that help with code generation, completi
 - **GitHub Copilot** — AI pair programmer: <https://github.com/features/copilot>
 - **OpenAI Codex** — AI code assistant: <https://openai.com/codex/>
 - **OpenHands (formerly OpenDevin)** — AI-driven development: <https://github.com/All-Hands-AI/OpenHands>
+- **ProPR** — Runs coding agents in isolated containers and worktrees for GitHub issues: <https://propr.dev/>
 - **Replit Agent** — AI agent for building apps: <https://replit.com/ai>
 - **Tabnine** — AI code completion: <https://www.tabnine.com>
 - **IBM Bob** — Enterprise AI software development partner: <https://www.ibm.com/products/watsonx-code-assistant>
