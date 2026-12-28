@@ -166,6 +166,7 @@ Reusable skills, tools, and Model Context Protocol (MCP) servers that extend age
 - **FastMCP** - Pythonic way to build MCP servers and clients: <https://github.com/jlowin/fastmcp>
 - **Model Context Protocol (MCP)** - MCP is an open-source standard for connecting AI applications to external systems: <https://modelcontextprotocol.io/docs/getting-started/intro>
 - **Context Forge MCP Gateway** - A Model Context Protocol (MCP) Gateway & Registry. Serves as a central management point for tools, resources, and prompts that can be accessed by MCP-compatible LLM applications: <https://github.com/IBM/mcp-context-forge>
+- **Sofia MCP** — Draft and schedule social posts through a hosted OAuth connection: <https://docs.sofia-post.com/en/developers/mcp-clients>
 
 ---
 
